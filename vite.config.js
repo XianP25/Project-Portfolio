@@ -6,5 +6,7 @@ export default defineConfig({
   server: {
     port: 3000,
     open: true
-  }
+  },
+  // 👇 Add this for GitHub Pages
+  base: "/Project-Portfolio/"
 })
